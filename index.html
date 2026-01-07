@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>3 Mini JS Projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>JavaScript Mini Projects</h1>
+
+<!-- 1. Counter -->
+<div class="card">
+  <h2>Counter App</h2>
+  <h3 id="count">0</h3>
+  <button onclick="decrease()">-</button>
+  <button onclick="reset()">Reset</button>
+  <button onclick="increase()">+</button>
+</div>
+
+<!-- 2. Show Password -->
+<div class="card">
+  <h2>Login</h2>
+  <input type="text" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <label>
+    <input type="checkbox" onclick="togglePassword()"> Show Password
+  </label>
+</div>
+
+<!-- 3. Number Checker -->
+<div class="card">
+  <h2>Odd / Even / Prime</h2>
+  <input type="number" id="num" placeholder="Enter number">
+  <button onclick="checkNumber()">Check</button>
+  <p id="result"></p>
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
